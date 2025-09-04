@@ -88,7 +88,7 @@
 </head>
 <body>
   <main class="container">
-    <form class="card" action="#" method="post" novalidate>
+    <form action="{{route("contacto.store")}}" method="GET" >
       <h1>Contáctame</h1>
       <p class="desc">Completa el formulario y te responderé lo antes posible.</p>
 

@@ -4,8 +4,16 @@ use Illuminate\Support\Facades\Route;
 
 
 Route::get('/contacto', function () {
+
+    //print_r($_GET);
     return view("formulario");
 });
+
+Route::get('/contacto/store', function () {
+
+    print_r($_GET);
+    
+})->name("contacto.store");
 
 Route::get('/', function () {
 
