@@ -20,5 +20,17 @@ Route::get('/', function () {
     echo "Mi nombre es $name, tengo $age años y mido $height metros";
 
 
+    echo "*******ESTRUCTURAS DE CONTROL********** <br><br>" ;
+
+    $menssege = "Hola soy $name, ";
+    echo "<br><br>";
+    if ($age >= 18) {
+         $menssege .= "Eres mayor de edad <br>";
+    } else {
+         $menssege.=  "Eres Adulto <br>";
+    }
+    echo $menssege;
+
+   
 
 });
